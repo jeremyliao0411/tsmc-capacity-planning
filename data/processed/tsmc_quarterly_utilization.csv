@@ -1,0 +1,60 @@
+quarter,year,q,shipment_m_12in,capacity_low_m,capacity_high_m,util_low_pct,util_mid_pct,util_high_pct,official_annual_util_pct,gross_margin_pct,inventory_days,tsmc_stated_util_direction,capacity_source
+2012Q1,2012,1,1.297,1.6352,1.6352,79.3181,79.3181,79.3181,91.0,47.7,47.0,n/a (no prior quarter in range),implied = shipment / official utilization (20-F)
+2012Q2,2012,2,1.645,1.6883,1.6883,97.4361,97.4361,97.4361,91.0,48.6,44.0,higher,implied = shipment / official utilization (20-F)
+2012Q3,2012,3,1.716,1.7396,1.7396,98.6437,98.6437,98.6437,91.0,48.8,44.0,lower,implied = shipment / official utilization (20-F)
+2012Q4,2012,4,1.584,1.7891,1.7891,88.5354,88.5354,88.5354,91.0,47.2,50.0,lower,implied = shipment / official utilization (20-F)
+2013Q1,2013,1,1.587,1.8386,1.8386,86.3141,86.3141,86.3141,91.0,45.8,51.0,higher,implied = shipment / official utilization (20-F)
+2013Q2,2013,2,1.793,1.8882,1.8882,94.9606,94.9606,94.9606,91.0,49.0,47.0,higher,implied = shipment / official utilization (20-F)
+2013Q3,2013,3,1.864,1.94,1.94,96.0823,96.0823,96.0823,91.0,48.5,45.0,lower,implied = shipment / official utilization (20-F)
+2013Q4,2013,4,1.719,1.9942,1.9942,86.2006,86.2006,86.2006,91.0,44.5,45.0,lower,implied = shipment / official utilization (20-F)
+2014Q1,2014,1,1.718,2.0484,2.0484,83.8717,83.8717,83.8717,97.0,47.5,52.0,higher,implied = shipment / official utilization (20-F)
+2014Q2,2014,2,2.053,2.1025,2.1025,97.6434,97.6434,97.6434,97.0,49.8,51.0,higher,implied = shipment / official utilization (20-F)
+2014Q3,2014,3,2.267,2.1579,2.1579,105.0563,105.0563,105.0563,97.0,50.5,56.0,not stated,implied = shipment / official utilization (20-F)
+2014Q4,2014,4,2.225,2.2144,2.2144,100.4791,100.4791,100.4791,97.0,49.7,58.0,lower,implied = shipment / official utilization (20-F)
+2015Q1,2015,1,2.287,2.2709,2.2709,100.7093,100.7093,100.7093,93.0,49.3,57.0,lower,implied = shipment / official utilization (20-F)
+2015Q2,2015,2,2.24,2.3274,2.3274,96.245,96.245,96.245,93.0,48.5,62.0,lower,implied = shipment / official utilization (20-F)
+2015Q3,2015,3,2.216,2.3874,2.3874,92.8188,92.8188,92.8188,93.0,48.2,59.0,higher,implied = shipment / official utilization (20-F)
+2015Q4,2015,4,2.02,2.451,2.451,82.4137,82.4137,82.4137,93.0,48.6,62.0,lower,implied = shipment / official utilization (20-F)
+2016Q1,2016,1,2.056,2.5147,2.5147,81.7609,81.7609,81.7609,92.0,44.9,54.0,lower,implied = shipment / official utilization (20-F)
+2016Q2,2016,2,2.297,2.5783,2.5783,89.0913,89.0913,89.0913,92.0,51.5,54.0,higher,implied = shipment / official utilization (20-F)
+2016Q3,2016,3,2.638,2.6426,2.6426,99.8251,99.8251,99.8251,92.0,50.7,44.0,higher,implied = shipment / official utilization (20-F)
+2016Q4,2016,4,2.614,2.7078,2.7078,96.5373,96.5373,96.5373,92.0,52.3,41.0,not stated,implied = shipment / official utilization (20-F)
+2017Q1,2017,1,2.473,2.7729,2.7729,89.1847,89.1847,89.1847,91.0,51.9,44.0,lower,implied = shipment / official utilization (20-F)
+2017Q2,2017,2,2.533,2.838,2.838,89.2519,89.2519,89.2519,91.0,50.8,52.0,not stated,implied = shipment / official utilization (20-F)
+2017Q3,2017,3,2.744,2.898,2.898,94.6865,94.6865,94.6865,91.0,49.9,53.0,higher,implied = shipment / official utilization (20-F)
+2017Q4,2017,4,2.699,2.9527,2.9527,91.4064,91.4064,91.4064,91.0,50.0,52.0,higher,implied = shipment / official utilization (20-F)
+2018Q1,2018,1,2.68,3.0075,3.0075,89.1102,89.1102,89.1102,87.0,50.3,63.0,lower,implied = shipment / official utilization (20-F)
+2018Q2,2018,2,2.674,3.0623,3.0623,87.3207,87.3207,87.3207,87.0,47.8,74.0,lower,implied = shipment / official utilization (20-F)
+2018Q3,2018,3,2.712,3.0919,3.0919,87.7127,87.7127,87.7127,87.0,47.4,73.0,not stated,implied = shipment / official utilization (20-F)
+2018Q4,2018,4,2.686,3.0964,3.0964,86.7451,86.7451,86.7451,87.0,47.7,67.0,higher,implied = shipment / official utilization (20-F)
+2019Q1,2019,1,2.205,3.1009,3.1009,71.1074,71.1074,71.1074,81.0,41.3,79.0,lower,implied = shipment / official utilization (20-F)
+2019Q2,2019,2,2.308,3.1055,3.1055,74.3207,74.3207,74.3207,81.0,43.0,76.0,not stated,implied = shipment / official utilization (20-F)
+2019Q3,2019,3,2.733,3.1314,3.1314,87.2786,87.2786,87.2786,81.0,47.6,65.0,higher,implied = shipment / official utilization (20-F)
+2019Q4,2019,4,2.823,3.1786,3.1786,88.812,88.812,88.812,81.0,50.2,55.0,higher,implied = shipment / official utilization (20-F)
+2020Q1,2020,1,2.925,3.2259,3.2259,90.6724,90.6724,90.6724,94.0,51.8,53.0,higher,implied = shipment / official utilization (20-F)
+2020Q2,2020,2,2.985,3.2732,3.2732,91.1959,91.1959,91.1959,94.0,53.0,55.0,not stated,implied = shipment / official utilization (20-F)
+2020Q3,2020,3,3.24,3.3066,3.3378,97.9864,97.5277,97.069,94.0,53.4,58.0,higher,implied = shipment / official utilization (20-F)
+2020Q4,2020,4,3.246,3.3261,3.4199,97.5909,96.2532,94.9156,94.0,54.0,73.0,not stated,implied = shipment / official utilization (20-F)
+2021Q1,2021,1,3.359,3.3457,3.5019,100.3982,98.1584,95.9186,,52.4,83.0,lower,20-F stated capacity +/- 0.5 rounding
+2021Q2,2021,2,3.449,3.3652,3.584,102.4894,99.3617,96.2339,,50.0,85.0,not stated,20-F stated capacity +/- 0.5 rounding
+2021Q3,2021,3,3.646,3.4062,3.6562,107.0385,103.3791,99.7197,,51.3,85.0,not stated,20-F stated capacity +/- 0.5 rounding
+2021Q4,2021,4,3.725,3.4688,3.7188,107.3874,103.7777,100.1681,,52.7,88.0,not stated,20-F stated capacity +/- 0.5 rounding
+2022Q1,2022,1,3.778,3.5312,3.7812,106.9876,103.4508,99.914,,55.6,88.0,not stated,20-F stated capacity +/- 0.5 rounding
+2022Q2,2022,2,3.799,3.5938,3.8438,105.7113,102.2735,98.8358,,59.1,95.0,not stated,20-F stated capacity +/- 0.5 rounding
+2022Q3,2022,3,3.974,3.6562,3.9062,108.6906,105.2125,101.7344,,60.4,90.0,not stated,20-F stated capacity +/- 0.5 rounding
+2022Q4,2022,4,3.702,3.7188,3.9688,99.5496,96.4142,93.2787,,62.2,93.0,lower,20-F stated capacity +/- 0.5 rounding
+2023Q1,2023,1,3.227,3.7812,4.0312,85.3421,82.6959,80.0496,,56.3,96.0,lower,20-F stated capacity +/- 0.5 rounding
+2023Q2,2023,2,2.916,3.8438,4.0938,75.8634,73.547,71.2305,,54.1,99.0,lower,20-F stated capacity +/- 0.5 rounding
+2023Q3,2023,3,2.902,3.9062,4.1562,74.2912,72.0569,69.8226,,54.3,96.0,higher,20-F stated capacity +/- 0.5 rounding
+2023Q4,2023,4,2.957,3.9688,4.2188,74.5071,72.2995,70.0919,,53.0,85.0,not stated,20-F stated capacity +/- 0.5 rounding
+2024Q1,2024,1,3.03,4.0312,4.2812,75.1628,72.9683,70.7737,,53.1,90.0,not stated,20-F stated capacity +/- 0.5 rounding
+2024Q2,2024,2,3.125,4.0938,4.3438,76.3359,74.1392,71.9424,,53.2,83.0,not stated,20-F stated capacity +/- 0.5 rounding
+2024Q3,2024,3,3.338,4.1406,4.3906,80.6158,78.3207,76.0256,,57.8,87.0,higher,20-F stated capacity +/- 0.5 rounding
+2024Q4,2024,4,3.418,4.1719,4.4219,81.9296,79.6136,77.2975,,59.0,80.0,higher,20-F stated capacity +/- 0.5 rounding
+2025Q1,2025,1,3.259,4.2031,4.4531,77.5375,75.3611,73.1846,,58.8,83.0,not stated,20-F stated capacity +/- 0.5 rounding
+2025Q2,2025,2,3.718,4.2344,4.4844,87.8052,85.3576,82.9101,,58.6,76.0,higher,20-F stated capacity +/- 0.5 rounding
+2025Q3,2025,3,4.085,4.2617,4.543,95.8533,92.8863,89.9192,,59.5,74.0,higher,20-F stated capacity +/- 0.5 rounding
+2025Q4,2025,4,3.961,4.2852,4.6289,92.4354,89.0032,85.571,,62.3,74.0,higher,20-F stated capacity +/- 0.5 rounding
+2026Q1,2026,1,4.174,4.3086,4.7148,96.8762,92.7025,88.5289,,66.2,80.0,higher,"extrapolated 2025 + 0.875/yr, +/- 1"
+2026Q2,2026,2,4.336,4.332,4.8008,100.0916,95.2051,90.3186,,67.7,87.0,higher,"extrapolated 2025 + 0.875/yr, +/- 1"
+2026Q3,2026,3,4.476,4.3711,4.8711,102.4,97.1445,91.889,,66.4,82.0,not stated,"extrapolated 2025 + 0.875/yr, +/- 1"
