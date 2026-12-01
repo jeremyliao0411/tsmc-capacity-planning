@@ -47,12 +47,12 @@ So plan in wafers per node (N3, N2, …) plus packaging capacity, not in total w
 
 ## R4 · Watch inventory days and big swings, not small wiggles
 
-- **Inventory days rose before both dips.** TSMC's own inventory days climbed from 83 (2021Q1) to 95 (2022Q2) while fabs were still above 100%; utilization then fell below 80% for **8 quarters in a row** (2023Q2–2025Q1), and inventory days peaked at **99** in 2023Q2. Before 2019's dip, inventory days had also risen (63 → 74 in 2018). *Two episodes only: a warning sign to watch, not a tested rule.*
+- **Inventory days rose before both dips.** TSMC's own inventory days climbed from 83 (2021Q1) to 95 (2022Q2) while fabs were still above 100%; utilization then fell below 80% for **8 quarters in a row** (2023Q2–2025Q1), and inventory days peaked at **99** in 2023Q2. Before 2019's dip, inventory days had also risen (63 -> 74 in 2018). *Two episodes only: a warning sign to watch, not a tested rule.*
 - **Trust big moves, not small ones.** When quarterly shipments moved 5% or more, our utilization direction matched TSMC's own wording 20 / 20 times. Under 5%, only 9 / 20. Overall 29 / 40 = 72.5%, below the 80% bar we set beforehand, so we report it as a miss.
 
 ---
 
-## Limits (all in one place)
+## Limits
 
 1. **Utilization is estimated**, not official, after 2020. Quarter-to-quarter moves under about 5% are noise.
 2. After 2021, utilization may read **about 1 point high**: the 20-F's capacity sentence and its utilization footnote count capacity differently.
@@ -69,10 +69,10 @@ So plan in wafers per node (N3, N2, …) plus packaging capacity, not in total w
 | step | question | notebook |
 |---|---|---|
 | 0 | Rebuild utilization from 71 reports | `01_extract_management_reports.ipynb`, Excel `excel/utilization_build.xlsx` |
-| ① | How busy were the fabs? | `02_utilization_time_series.ipynb` |
-| ② | What is a point of utilization worth? | `03_margin_regression.ipynb` |
-| ③ | How much to add, given uncertain demand? | `04_capacity_monte_carlo.ipynb` |
-| ④ | Does capex tell us capacity? | `05_capex_vs_capacity.ipynb` |
-| ③+ | Which mistake costs more? | `06_shortage_vs_idle_cost.ipynb` |
+| 1 | How busy were the fabs? | `02_utilization_time_series.ipynb` |
+| 2 | What is a point of utilization worth? | `03_margin_regression.ipynb` |
+| 3 | How much to add, given uncertain demand? | `04_capacity_monte_carlo.ipynb` |
+| Side check | Does capex tell us capacity? | `05_capex_vs_capacity.ipynb` |
+| 4 | Which mistake costs more? | `06_shortage_vs_idle_cost.ipynb` |
 
 Every rule (pass bars, models, assumptions) was written down before running. The full method is in [METHOD.md](../METHOD.md).

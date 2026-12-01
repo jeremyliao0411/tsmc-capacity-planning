@@ -23,7 +23,7 @@ df["era"] = np.select([df.year >= 2023, df.year >= 2021], ["AI era 2023+", "Shor
 fig, axes = plt.subplots(2, 2, figsize=(13, 9))
 (a1, a2), (a3, a4) = axes
 
-# ① utilization over time (notebook 02)
+# 1. utilization over time (notebook 02)
 x = np.arange(len(df)); ticks = [i for i, q in enumerate(df.quarter) if q.endswith("Q1") and int(q[:4]) % 2 == 0]
 a1.fill_between(x, df.util_low_pct, df.util_high_pct, color=BLUE, alpha=0.25, label="low–high estimate")
 a1.plot(x, df.util_mid_pct, color=BLUE, lw=2, label="midpoint")
@@ -33,10 +33,10 @@ for yr_ in (2019, 2023):
     a1.text(i.mean(), 62, str(yr_), ha="center", fontsize=9, color="#555")
 a1.set_xticks(ticks, [df.quarter[i][:4] for i in ticks]); a1.set_ylim(60, 110)
 a1.set_ylabel("Utilization (%)")
-a1.set_title("① How busy were the fabs? Two dips, 2023 as deep as 2019", fontsize=11, loc="left")
+a1.set_title("1. How busy were the fabs? Two dips, 2023 as deep as 2019", fontsize=11, loc="left")
 a1.legend(frameon=False, fontsize=8.5, loc="upper left")
 
-# ② margin vs utilization by era (notebook 03, model B)
+# 2. margin vs utilization by era (notebook 03, model B)
 colors = {"Base 2012–20": BLUE, "Shortage 2021–22": ORANGE, "AI era 2023+": GREEN}
 d = df.assign(shortage=(df.era == "Shortage 2021–22").astype(int), ai_era=(df.era == "AI era 2023+").astype(int))
 b = smf.ols("gross_margin_pct ~ util_mid_pct + shortage + ai_era", d).fit(cov_type="HAC", cov_kwds={"maxlags": 4})
@@ -49,10 +49,10 @@ for era, c in colors.items():
 a2.text(0.98, 0.04, f"+10 pp utilization ≈ +{b.params.util_mid_pct * 10:.1f} pp margin\nAI-era floor +{b.params.ai_era:.1f} pp",
         transform=a2.transAxes, ha="right", fontsize=9.5, color=INK)
 a2.set_xlabel("Utilization (%)"); a2.set_ylabel("Gross margin (%)")
-a2.set_title("② What is busy worth? Same slope, the AI era sits higher", fontsize=11, loc="left")
+a2.set_title("2. What is busy worth? Same slope, the AI era sits higher", fontsize=11, loc="left")
 a2.legend(frameon=False, fontsize=8.5, loc="upper left")
 
-# ③ how much to add next year (notebooks 04 + 06): expected cost, idle cost A, shortfall cost v2
+# 3. how much to add next year (notebooks 04 + 06): expected cost, idle cost A, shortfall cost v2
 yr = df.groupby("year").agg(n=("q", "size"), ship=("shipment_m_12in", "sum"), cap=("capacity_mid_m", "sum"))
 yr = yr[yr.n == 4]
 growth = yr.ship.pct_change().dropna().to_numpy()
@@ -76,9 +76,9 @@ a3.annotate(f"cheapest ≈ +{best:.0f}%", (best, cost.min()), xytext=(best + 1.2
 a3.axhline(0, color=GREY, lw=1)
 a3.text(7.25, cost.max() * 0.85, "recommended\n+5% to +9.5%", ha="center", fontsize=9.5, color="#555")
 a3.set_xlabel("Capacity added next year (%)"); a3.set_ylabel("Expected cost vs adding nothing (NT$ bn)")
-a3.set_title(f"③ How much to add? A lost wafer costs {gp0 / ship0 / co:.0f}–{cu / co:.0f}× a year of idle capacity", fontsize=11, loc="left")
+a3.set_title(f"3. How much to add? A lost wafer costs {gp0 / ship0 / co:.0f}–{cu / co:.0f}× a year of idle capacity", fontsize=11, loc="left")
 
-# ④ capex per wafer of new capacity (notebook 05)
+# 4. capex per wafer of new capacity (notebook 05)
 capex_usd["year"] = capex_usd.quarter.str[:4].astype(int)
 cx = capex_usd.groupby("year").agg(n=("quarter", "size"), capex=("capex_usd_bn", "sum"))
 cx = cx[cx.n == 4].capex
@@ -92,7 +92,7 @@ a4.text(2015, early + 3, f"avg {early:.0f}k", ha="center", fontsize=9, color=INK
 a4.text(2023.5, late + 3, f"avg {late:.0f}k", ha="center", fontsize=9, color=INK)
 a4.set_ylabel("Last year's capex ÷ capacity added\n(US$ thousand per wafer)")
 a4.set_xticks(cpw.index[::2])
-a4.set_title(f"④ A dollar buys {late / early:.1f}× less new capacity than in 2013–17", fontsize=11, loc="left")
+a4.set_title(f"4. A dollar buys {late / early:.1f}× less new capacity than in 2013–17", fontsize=11, loc="left")
 
 fig.suptitle("TSMC: how much capacity to add next year? Built from 71 quarterly reports, 2012Q1–2026Q3",
              fontsize=13, fontweight="bold", x=0.01, ha="left")
